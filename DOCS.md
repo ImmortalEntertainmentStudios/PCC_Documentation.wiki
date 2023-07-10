@@ -10,7 +10,7 @@ In this content overview you will see how the PROCEDURAL CHARACTER COMPONENT fun
 
 ![image](https://github.com/ImmortalEntertainmentStudios/PCC_Documentation/assets/139135703/c9a6ec60-868b-42e1-9b8b-373068b3211a)
 
-- _Calculate Mouse Axis |  Calculate Move Axis _
+- _Calculate Mouse Axis_ |  _Calculate Move Axis_
   
  These Two Function are used to calculate the input axis of keys [A|S|W|D] and Mouse input. We use these function in order to determine our characters arm sway. 
 - Set Aiming
