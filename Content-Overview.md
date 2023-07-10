@@ -6,10 +6,10 @@ In this content overview you will see how the PROCEDURAL CHARACTER COMPONENT fun
 ![image](https://github.com/ImmortalEntertainmentStudios/PCC_Documentation/assets/139135703/4eac1ffb-2a13-4785-8d4f-39ac8c5e0a2c)
 
 
-## _Calculate Mouse Axis_ |  _Calculate Move Axis_
+- _Calculate Mouse Axis_ |  _Calculate Move Axis_
   
 These Two Function are used to calculate the input axis of keys [A|S|W|D] and Mouse input. We use these function in order to determine our characters arm sway. 
-##  _Set Aiming_
+- _Set Aiming_
  
 This function is just a simple Boolean and can be extended to your liking. The way it is used in the component is by alternating our spring and sway values to a smaller value. For example, if you are aiming, the character will decrease the sway and make the wobble effect stiffer. 
 * _Open Close Adjuster Hud_
@@ -33,7 +33,10 @@ The Character BPI needs to be under the implemented interfaces in the Base Chara
 
 ## Third Person Character
 
-This blueprint is the character that should get spawned when playing in the editor. The logic within this blueprint was kept simple by only using these two functions below
+This blueprint is the character that should get spawned when playing in the editor. The logic within this blueprint was kept simple by only Utilizing these two functions below
+
+![image](https://github.com/ImmortalEntertainmentStudios/PCC_Documentation/assets/139135703/1f88965c-b5f9-4626-9e5e-5dc47e009ccb)
+
 
 ### Non-Goals
 
