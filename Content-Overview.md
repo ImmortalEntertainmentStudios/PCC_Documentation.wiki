@@ -78,17 +78,26 @@ To easily incorporate footstep type and foot placement customization, one can ut
 ## Main Animation Graph
 - **_Layer Left Arm:_**
 
+![image](https://github.com/ImmortalEntertainmentStudios/PCC_Documentation/assets/139135703/2a981b0a-6680-483c-9859-a4b9eb39a6f2)
+
 This function is used to determine if the character will use their left hand on sprint. Additionally, it also activates or deactivates the hand IK. This can be altered using the “Adjuster Hud”.
 
 - **_Get Gait:_**
+
+![image](https://github.com/ImmortalEntertainmentStudios/PCC_Documentation/assets/139135703/d376bf49-b111-440b-a656-08ff5ef52e29)
+
 
 The get gait message is called via the character. This sets the character gait in the main animgraph and is utilized in the procedural graph. 
 
 - **_Linked Graph:_**
 
+![image](https://github.com/ImmortalEntertainmentStudios/PCC_Documentation/assets/139135703/19331356-db1d-469b-ab96-3d7da27d8a44)
+
 This is the most important node that must be attached to make the procedural animations work. As you can see, we are using the properties located in the main animgraph in our linked graph. This is to change those values via the main animgraph values. 
 
 - **_Hand Shake Unset:_**
+
+![image](https://github.com/ImmortalEntertainmentStudios/PCC_Documentation/assets/139135703/7805d88b-704a-43ae-addd-2b4f323ea0f6)
 
 This function maintains the shakes target value at 0 while still giving the shake affect time to finish. It can get placed when the character is idle or when you choose to disable the shake
 ***
