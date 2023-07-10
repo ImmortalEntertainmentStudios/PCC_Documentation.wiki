@@ -2,15 +2,22 @@
 
 Author: Edgar Cantu 
 
-## Introduction
+## CONTENT OVERVIEW
 
-### Rationale
+In this content overview you will see how the PROCEDURAL CHARACTER COMPONENT functions! We will look over all functions and their functionalities. For additional support, please join the discord to enter our private channels. There you will find additional support regarding the logic behind the functions and parameters in use. 
 
-What are you trying to accomplish? What’s wrong with things the way they are now?
+### Base Character 
 
-### Background
+![image](https://github.com/ImmortalEntertainmentStudios/PCC_Documentation/assets/139135703/c9a6ec60-868b-42e1-9b8b-373068b3211a)
 
-Describe any historical context that would be needed to understand the document, including legacy considerations.
+- _Calculate Mouse Axis |  Calculate Move Axis _
+   These Two Function are used to calculate the input axis of keys [A|S|W|D] and Mouse input. We use these function in order to determine our characters arm sway. 
+- Set Aiming
+  This function is just a simple Boolean and can be extended to your liking. The way it is used in the component is by alternating our spring and sway values to a smaller value. For example, if you are aiming, the character will decrease the sway and make the wobble effect stiffer. 
+* John Adams
++ Thomas Jefferson- George Washington
+* John Adams
++ Thomas Jefferson
 
 ### Terminology
 
