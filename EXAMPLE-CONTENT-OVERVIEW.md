@@ -32,10 +32,14 @@ The Character component is attached to the base character. Here is where we are 
 
 ![image](https://github.com/ImmortalEntertainmentStudios/PCC_Documentation/assets/139135703/09c9fe78-dc9c-4aa0-95d9-7c1d98ea57e4)
 
-The Character BPI needs to be under the implemented interfaces in the Base Character. The reason we are utilizing it in our character is to retrieve the character component from a character parameter. Additionally, we are using it to determine the current gait the character is in
-### Terminology
+The Character BPI needs to be under the implemented interfaces in the Base Character. The reason we are utilizing it in our character is to retrieve the character component from a character parameter. Additionally, we are using it to determine the current gait the character is in. 
 
-If the document uses any special words or terms, list them here.
+***
+
+
+## Third Person Character
+
+This blueprint is the character that should get spawned when playing in the editor. The logic within this blueprint was kept simple by only using these two functions below
 
 ### Non-Goals
 
