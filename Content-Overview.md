@@ -1,6 +1,6 @@
-Welcome to the content overview of the PROCEDURAL CHARACTER COMPONENT! In this guide, we will explore the functions and functionalities of this powerful tool. Whether you're a game developer, a computer graphics enthusiast, or simply curious about procedural character generation, this overview will provide you with valuable insights
+Welcome to the content overview of the PROCEDURAL CHARACTER COMPONENT! In this guide, we will explore the functions and functionalities of this powerful tool. Whether you're a game developer or simply curious about procedural character generation, this overview will provide you with valuable insights. To gain a deeper understanding of the component and its underlying logic, please consider joining the [Discord](https://discord.gg/phantom-814427844222517268) community. By joining the private channels, you can ask questions regarding the logic behind the component where the creator can assist you. 
 
-Let's delve into the key features and functions of the PROCEDURAL CHARACTER COMPONENT:
+Now let's delve into the key features and functions of the PROCEDURAL CHARACTER COMPONENT:
 
 ## Base Character 
 
