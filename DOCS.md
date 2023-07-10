@@ -8,19 +8,31 @@ In this content overview you will see how the PROCEDURAL CHARACTER COMPONENT fun
 
 ### Base Character 
 
-![image](https://github.com/ImmortalEntertainmentStudios/PCC_Documentation/assets/139135703/c9a6ec60-868b-42e1-9b8b-373068b3211a)
+***
+![image](https://github.com/ImmortalEntertainmentStudios/PCC_Documentation/assets/139135703/4eac1ffb-2a13-4785-8d4f-39ac8c5e0a2c)
+
 
 - _Calculate Mouse Axis_ |  _Calculate Move Axis_
   
- These Two Function are used to calculate the input axis of keys [A|S|W|D] and Mouse input. We use these function in order to determine our characters arm sway. 
+These Two Function are used to calculate the input axis of keys [A|S|W|D] and Mouse input. We use these function in order to determine our characters arm sway. 
 - _Set Aiming_
+ 
+This function is just a simple Boolean and can be extended to your liking. The way it is used in the component is by alternating our spring and sway values to a smaller value. For example, if you are aiming, the character will decrease the sway and make the wobble effect stiffer. 
+* _Open Close Adjuster Hud_
 
-  This function is just a simple Boolean and can be extended to your liking. The way it is used in the component is by alternating our spring and sway values to a smaller value. For example, if you are aiming, the character will decrease the sway and make the wobble effect stiffer. 
-* John Adams
-+ Thomas Jefferson- George Washington
-* John Adams
-+ Thomas Jefferson
+This function simply opens and closes the main HUD where the parameters can be altered.  You can use any key input to open and close the UI. 
+- _Set Gait_
 
+In order for our values to change dynamically we must set this function to each specific action. Each gait has its own Walk Speeds, it is made simple so the developer (you) can extend this by having a weight system for example.
++ _Character Component_ 
+
+The Character component is attached to the base character. Here is where we are using the Character_BPI in order to retrieve the component from the character. Adding the component should be one of the first things that needs to be added to the character. This component has all the functions that we need to make our procedural adjustments work. 
+
++ _Character BPI_
+
+![image](https://github.com/ImmortalEntertainmentStudios/PCC_Documentation/assets/139135703/09c9fe78-dc9c-4aa0-95d9-7c1d98ea57e4)
+
+The Character BPI needs to be under the implemented interfaces in the Base Character. The reason we are utilizing it in our character is to retrieve the character component from a character parameter. Additionally, we are using it to determine the current gait the character is in
 ### Terminology
 
 If the document uses any special words or terms, list them here.
