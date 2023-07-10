@@ -13,7 +13,8 @@ In this content overview you will see how the PROCEDURAL CHARACTER COMPONENT fun
 - _Calculate Mouse Axis_ |  _Calculate Move Axis_
   
  These Two Function are used to calculate the input axis of keys [A|S|W|D] and Mouse input. We use these function in order to determine our characters arm sway. 
-- Set Aiming
+- _Set Aiming_
+
   This function is just a simple Boolean and can be extended to your liking. The way it is used in the component is by alternating our spring and sway values to a smaller value. For example, if you are aiming, the character will decrease the sway and make the wobble effect stiffer. 
 * John Adams
 + Thomas Jefferson- George Washington
