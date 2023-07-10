@@ -2,11 +2,13 @@ Welcome to the content overview of the PROCEDURAL CHARACTER COMPONENT! In this g
 
 Now let's delve into the key features and functions of the PROCEDURAL CHARACTER COMPONENT:
 
+***
+
+
 ## Base Character 
 The base character serves as the foundation for procedural character generation. It includes various functions to calculate input axes for keys and mouse, set aiming parameters, manage the adjuster HUD, and control character gait. By customizing these functions, you can create unique character behaviors and movements.
 
-***
-![image](https://github.com/ImmortalEntertainmentStudios/PCC_Documentation/assets/139135703/4eac1ffb-2a13-4785-8d4f-39ac8c5e0a2c)
+![image](https://github.com/ImmortalEntertainmentStudios/PCC_Documentation/assets/139135703/1c31482f-57ec-4afd-8ed9-f3bdc42a8610)
 
 + **_Character BPI_**
 
@@ -32,9 +34,7 @@ This function simply opens and closes the main HUD where the parameters can be a
 
 In order for our values to change dynamically we must set this function to each specific action. Each gait has its own Walk Speeds, it is made simple so the developer (you) can extend this by having a weight system for example.
 
-
 ***
-
 
 ## Third Person Character
 
@@ -51,7 +51,7 @@ This function gets all parameters that are set within a DA (Data Asset). The fun
 
 The data asset holds multiple structs, the structs contain parameters that are used to dynamically change the location/rotation of the object in hand. In addition, the parameters that are used for the wobble effect are also included in the DA. The reason a DA is being used is in the case the character has different objects to be held. The DA can be set and called by a blueprint containing the specified DA. This gives each held object their own unique adjustments. 
 
-![image](https://github.com/ImmortalEntertainmentStudios/PCC_Documentation/assets/139135703/a9ce4c96-b587-4f8a-94d4-911df3f1aa30)
+![image](https://github.com/ImmortalEntertainmentStudios/PCC_Documentation/assets/139135703/e77ea1c0-65d6-42b1-a0d8-910a192b7864)
 _In the picture above is the inside of the DA, all values here can be set using the Adjuster HUD.  However, if the values need some quick adjustments, they can also be altered within the DA._
 
 - **_Hand IK:_**
@@ -69,4 +69,57 @@ _In the picture above is the inside of the DA, all values here can be set using 
 To easily incorporate footstep type and foot placement customization, one can utilize the animnotify feature by adding it to any animation. The animnotify serves as the trigger for the wobble effect, enhancing the character's movement. By integrating this functionality, animators gain greater control over the footstep type and foot placement, allowing for more dynamic and realistic animations. This approach lets us effortlessly trigger the character wobble effortlessly
 
 ## Character Component 
-To get access to the documentation needed for the component please join the [Discord](https://discord.gg/phantom-814427844222517268). There you will receive extensive docs on how the character component functions. Please give your order ID to “Crypto” and you will gain access to the support channels regarding the asset. 
+`**_To get access to the documentation needed for the component please join the [Discord](https://discord.gg/phantom-814427844222517268). There you will receive extensive docs on how the character component functions. Please give your order ID to “Crypto” and you will gain access to the support channels regarding the asset. _**`
+
+## Main Animation Graph
+- **_Layer Left Arm:_**
+
+This function is used to determine if the character will use their left hand on sprint. Additionally, it also activates or deactivates the hand IK. This can be altered using the “Adjuster Hud”.
+
+- **_Get Gait:_**
+
+The get gait message is called via the character. This sets the character gait in the main animgraph and is utilized in the procedural graph. 
+
+- **_Linked Graph:_**
+
+This is the most important node that must be attached to make the procedural animations work. As you can see, we are using the properties located in the main animgraph in our linked graph. This is to change those values via the main animgraph values. 
+
+- **_Hand Shake Unset:_**
+
+This function maintains the shakes target value at 0 while still giving the shake affect time to finish. It can get placed when the character is idle or when you choose to disable the shake
+***
+
+
+## Procedural Animation Graph
+
+ Let’s look at the main function that drives the procedural animations.
+
+- **_Update Procedural Animation:_**
+
+![image](https://github.com/ImmortalEntertainmentStudios/PCC_Documentation/assets/139135703/cc8aec15-7222-45a4-8963-58fea122050e)
+
+This function is in the Character BPI. All Values are set within the component and are called using this function. Looking at the picture below we have broken the “Procedural Parameters” struct. You will notice that we have floats and transforms. All floats and transforms will be set and called using the “Procedural Parameters” struct within the procedural character animation graph.
+
+Spine rotation
+
+![image](https://github.com/ImmortalEntertainmentStudios/PCC_Documentation/assets/139135703/b330aee2-4fb4-4d16-885a-79f7c53520e6)
+
+The spine rotation function is just what it sounds like! it calculates the values of our input to procedurally fix the pitch of the character. In addition, the same rotator uses the input value of our lean allowing our lean function to use the same rotator.
+
+## THE HUD
+
+- **_Adjuster Hud:_**
+
+![image](https://github.com/ImmortalEntertainmentStudios/PCC_Documentation/assets/139135703/ac559532-22ed-4a18-a870-215ab469cd2c)
+
+
+The adjuster hud is the main logic that carries this entire system. It is made easy to use and can be extended easily as well! (information used in interface located in discord support channel) 
+
+- **_Wobble Effect:_**
+
+This section works in a very similar fashion. The gait that the dev would like to modify can be selected by the tab. Once the tab is changed the values displayed should change automatically. Here the dev can change the transform of the arms allowing the dev to choose the pose they would like for the held object.
+
+- **_Hand offset:_**
+
+This section is able to change the amount of the wobble the arms have. You can select the spring to modify such as Roll, Pitch, Yaw, Xloc, YLoc, and Zloc from the tab. All action sections such as walk, run, sprint ect. Can be modified by adjusting the values. 
+
