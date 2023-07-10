@@ -17,3 +17,5 @@ The "Procedural Character Component" is a powerful asset designed to streamline 
 
 The PROCEDURAL CHARACTER COMPONENT revolutionizes character generation by offering a flexible, efficient, and creative solution. With its extensive set of functions and parameters, it empowers developers and artists to bring their unique characters to life in an automated and procedural manner.
 Developers can significantly reduce the time and effort required for character animation. It empowers users to create captivating and diverse animations with ease, even if they lack extensive programming skills.
+
+To get a better understanding of how the procedural component work, you can head over to the [Content overview page](https://github.com/ImmortalEntertainmentStudios/PCC_Documentation/wiki/Content-Overview) for a more in-depth look!
