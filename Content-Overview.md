@@ -8,7 +8,7 @@ Now let's delve into the key features and functions of the PROCEDURAL CHARACTER 
 ## Base Character 
 The base character serves as the foundation for procedural character generation. It includes various functions to calculate input axes for keys and mouse, set aiming parameters, manage the adjuster HUD, and control character gait. By customizing these functions, you can create unique character behaviors and movements.
 
-![image](https://github.com/ImmortalEntertainmentStudios/PCC_Documentation/assets/139135703/1c31482f-57ec-4afd-8ed9-f3bdc42a8610)
+![image](https://github.com/ImmortalEntertainmentStudios/PCC_Documentation/assets/139135703/33081dc6-19f3-44b9-9562-07172099b6ad)
 
 + **_Character BPI_**
 
@@ -33,6 +33,10 @@ This function simply opens and closes the main HUD where the parameters can be a
 - **_Set Gait_**
 
 In order for our values to change dynamically we must set this function to each specific action. Each gait has its own Walk Speeds, it is made simple so the developer (you) can extend this by having a weight system for example.
+
+- **_Lean Axis_**
+
+This function determines what angle the character should lean. 1 = lean right | -1 = lean left | 0 = stop lean. 
 
 ***
 
@@ -100,7 +104,7 @@ This function maintains the shakes target value at 0 while still giving the shak
 
 This function is in the Character BPI. All Values are set within the component and are called using this function. Looking at the picture below we have broken the “Procedural Parameters” struct. You will notice that we have floats and transforms. All floats and transforms will be set and called using the “Procedural Parameters” struct within the procedural character animation graph.
 
-Spine rotation
+- **_Spine rotation:_**
 
 ![image](https://github.com/ImmortalEntertainmentStudios/PCC_Documentation/assets/139135703/b330aee2-4fb4-4d16-885a-79f7c53520e6)
 
