@@ -1,6 +1,6 @@
-# [Title] Design Document
+# PROCEDURAL CHARACTER COMPONENT
 
-Author: [Your Name]
+Author: Edgar Cantu 
 
 ## Introduction
 
