@@ -1,7 +1,5 @@
 # CONTENT OVERVIEW
 
-## Procedural Character Component
-
 In this content overview you will see how the PROCEDURAL CHARACTER COMPONENT functions! We will look over all functions and their functionalities. For additional support, please join the discord to enter our private channels. There you will find additional support regarding the logic behind the functions and parameters in use. 
 
 ### Base Character 
