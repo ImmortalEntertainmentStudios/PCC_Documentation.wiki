@@ -70,7 +70,7 @@ _In the picture above is the inside of the DA, all values here can be set using 
 
 ![image](https://github.com/ImmortalEntertainmentStudios/PCC_Documentation/assets/139135703/ed5d70c9-7097-4e3b-93b0-bbb07309a4b4)
 
-To easily incorporate footstep type and foot placement customization, one can utilize the animnotify feature by adding it to any animation. The animnotify serves as the trigger for the wobble effect, enhancing the character's movement. By integrating this functionality, animators gain greater control over the footstep type and foot placement, allowing for more dynamic and realistic animations. This approach lets us effortlessly trigger the character wobble effortlessly
+To easily incorporate footstep type and foot placement customization, one can utilize the animnotify feature by adding it to any animation. The animnotify serves as the trigger for the wobble effect, enhancing the character's movement. This approach lets us effortlessly trigger the character wobble effortlessly
 
 ## Character Component 
 `**_To get access to the documentation needed for the component please join the [Discord](https://discord.gg/phantom-814427844222517268). There you will receive extensive docs on how the character component functions. Please give your order ID to “Crypto” and you will gain access to the support channels regarding the asset. _**`
