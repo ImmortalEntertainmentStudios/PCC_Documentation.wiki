@@ -1,57 +1,39 @@
-Welcome to the content overview of the PROCEDURAL CHARACTER COMPONENT! In this guide, we will explore the functions and functionalities of this powerful tool. Whether you're a game developer or simply curious about procedural character generation, this overview will provide you with valuable insights. To gain a deeper understanding of the component and its underlying logic, please consider joining the [Discord](https://discord.gg/phantom-814427844222517268) community. By joining the private channels, you can ask questions regarding the logic behind the component where the creator can assist you. 
+Welcome to the content overview of the PROCEDURAL CHARACTER COMPONENT! In this guide, we will explore the functions and their functionalities. This overview will provide you an in depth look at just how the component works. To gain a deeper understanding of the component and its underlying logic, please consider joining the [Discord](https://discord.gg/phantom-814427844222517268) community. You will need to leave an honest review, along with your discord name in order to gain access to the private channels. (leaving a review leaves a 'key' icon next your username letting me know you own the product.) 
 
-Now let's dive into the key features and functions of the PROCEDURAL CHARACTER COMPONENT:
+Now let's dive into the key features of the PROCEDURAL CHARACTER COMPONENT:
 
 ***
 
 
 ## Base Character 
-The base character serves as the foundation for procedural character generation. It includes various functions to calculate input axes for keys and mouse, set aiming parameters, manage the adjuster HUD, and control character gait. By customizing these functions, you can create unique character behaviors and movements.
+The base character is where you would need to set all the necessary input functions. These functions are for leaning, aiming, freelooking, switching sights, and pulling the trigger. 
 
-![image](https://github.com/ImmortalEntertainmentStudios/PCC_Documentation/assets/139135703/33081dc6-19f3-44b9-9562-07172099b6ad)
+![image](https://media.discordapp.net/attachments/841359226877116456/1206782219620716554/Screenshot_2024-02-11_230850.png?ex=65dd4286&is=65cacd86&hm=e31e1d7ba02c2eda7c7aa547c26c5bce6980426cb994b9c72d3539e389e4a789&=&format=webp&quality=lossless&width=581&height=468)
 
-+ **_Character BPI_**
+## Character BPI
 
 ![image](https://github.com/ImmortalEntertainmentStudios/PCC_Documentation/assets/139135703/09c9fe78-dc9c-4aa0-95d9-7c1d98ea57e4)
 
-The Character BPI is implemented in the base character and facilitates communication between different blueprints. By utilizing the Character BPI, you can access the character component from a character parameter and determine the current gait of the character. This interface adds flexibility and modularity to your character system. 
+The Character BPI is implemented in the base character and facilitates communication between different blueprints. By utilizing the Character BPI, you can access the character component from a character parameter and calculate all of our procedural values in our animgraph easily. 
 
-+ **_Character Component_**
-
-The character component is a crucial element that needs to be attached to the base character. It provides the necessary functions to make procedural adjustments work. Through the character component, you can fine-tune parameters and enable procedural character adjustments for a more dynamic and immersive experience.
-
-
-- **_Calculate Mouse Axis_ |  _Calculate Move Axis_**
-  
-These Two Function are used to calculate the input axis of keys [A|S|W|D] and Mouse input. We use these function in order to determine our characters arm sway. 
-- **_Set Aiming_**
- 
-This function is just a simple Boolean and can be extended to your liking. The way it is used in the component is by alternating our spring and sway values to a smaller value. For example, if you are aiming, the character will decrease the sway and make the wobble effect stiffer. 
-* **_Open Close Adjuster Hud_**
-
-This function simply opens and closes the main HUD where the parameters can be altered.  You can use any key input to open and close the UI. 
-- **_Set Gait_**
-
-In order for our values to change dynamically we must set this function to each specific action. Each gait has its own Walk Speeds, it is made simple so the developer (you) can extend this by having a weight system for example.
-
-- **_Lean Axis_**
-
-This function determines what angle the character should lean. 1 = lean right | -1 = lean left | 0 = stop lean. 
-
-***
-
-## Third Person Character
-
-This blueprint is the character that should get spawned when playing in the editor. this is a simplified blueprint that utilizes the functions from the base character to provide a starting point for character generation. You can build upon this blueprint and customize it to suit your specific project needs. The logic within this blueprint was kept simple by only Utilizing these two functions below
-
-![image](https://github.com/ImmortalEntertainmentStudios/PCC_Documentation/assets/139135703/1f88965c-b5f9-4626-9e5e-5dc47e009ccb)
+*_GET PROCEDURAL PAREMETERS:_*
+This function is called within the character using our BPI. This function is then used in our procedural animgraph
+![image](https://media.discordapp.net/attachments/841359226877116456/1206791141916413962/Screenshot_2024-02-12_213645.png?ex=65dd4ad5&is=65cad5d5&hm=44ca4df715572fa30651280c77d0b1103db7ef52404eb5310ce4cac119809dc8&=&format=webp&quality=lossless)
 
 
-- **_Update Held Object:_**
+## Character Component
 
-This function gets all parameters that are set within a DA (Data Asset). The function is only activated if a held object is valid, if it is not valid the function must have an empty DA. An example of when this function should be active would be when a character is switching weapons. 
+**_The character component is a crucial element that needs to be attached to the base character. It provides the necessary functions to make procedural adjustments work. Through the character component, you can fine-tune parameters and enable procedural character adjustments for a more dynamic and immersive experience._**
 
-- **_Data Asset:_**
+
+
+## Data Assets
+
+
+
+![image](https://media.discordapp.net/attachments/841359226877116456/1206799271895113748/Screenshot_2024-02-12_220913.png?ex=65dd5267&is=65cadd67&hm=bd841c246b33dacc217f4e15cfc779a81fb8c9a80e438d28b994d501504cbbe5&=&format=webp&quality=lossless)
+![image](https://media.discordapp.net/attachments/841359226877116456/1206799646974808084/Screenshot_2024-02-12_221041.png?ex=65dd52c1&is=65caddc1&hm=cb5db85c8d49cbe6025e17036cf73f1cc4159226181860f2b851708b2ddf6274&=&format=webp&quality=lossless)
+
 
 The data asset holds multiple structs, the structs contain parameters that are used to dynamically change the location/rotation of the object in hand. In addition, the parameters that are used for the wobble effect are also included in the DA. The reason a DA is being used is in the case the character has different objects to be held. The DA can be set and called by a blueprint containing the specified DA. This gives each held object their own unique adjustments. 
 
@@ -70,36 +52,26 @@ _In the picture above is the inside of the DA, all values here can be set using 
 
 ![image](https://github.com/ImmortalEntertainmentStudios/PCC_Documentation/assets/139135703/ed5d70c9-7097-4e3b-93b0-bbb07309a4b4)
 
-To easily incorporate footstep type and foot placement customization, one can utilize the animnotify feature by adding it to any animation. The animnotify serves as the trigger for the wobble effect, enhancing the character's movement. This approach lets us effortlessly trigger the character wobble effortlessly
+To easily incorporate footstep type and foot placement customization, one can utilize the animnotify feature by adding it to any animation. The animnotify serves as the trigger for the shake effect, this approach lets us effortlessly trigger the character arms shake. 
 
 ## Character Component 
-`**_To get access to the documentation needed for the component please join the [Discord](https://discord.gg/phantom-814427844222517268). There you will receive extensive docs on how the character component functions. Please give your order ID to “Crypto” and you will gain access to the support channels regarding the asset. _**`
 
-## Main Animation Graph
-- **_Layer Left Arm:_**
+*_To get access to the documentation needed for the component please leave a review and join the [Discord](https://discord.gg/phantom-814427844222517268). There you can ask me questions and get access to tutorial videos on how the character component functions as well as integration. Please let me (Crypto) know you have left a review and I will grant you access to the support channels regarding the asset._*
 
-![image](https://github.com/ImmortalEntertainmentStudios/PCC_Documentation/assets/139135703/2a981b0a-6680-483c-9859-a4b9eb39a6f2)
-
-This function is used to determine if the character will use their left hand on sprint. Additionally, it also activates or deactivates the hand IK. This can be altered using the “Adjuster Hud”.
-
-- **_Get Gait:_**
-
-![image](https://github.com/ImmortalEntertainmentStudios/PCC_Documentation/assets/139135703/d376bf49-b111-440b-a656-08ff5ef52e29)
+## ANIMATION
 
 
-The get gait message is called via the character. This sets the character gait in the main animgraph and is utilized in the procedural graph. 
+*_Linked Graph:_*
 
-- **_Linked Graph:_**
+![image](https://media.discordapp.net/attachments/841359226877116456/1206782220141068298/Screenshot_2024-02-12_205212.png?ex=65dd4286&is=65cacd86&hm=ddf0e29812e1ed911d7b662c513acd5458f9052c9f521460d154168b11ff8a77&=&format=webp&quality=lossless)
 
-![image](https://github.com/ImmortalEntertainmentStudios/PCC_Documentation/assets/139135703/19331356-db1d-469b-ab96-3d7da27d8a44)
+This is the most important node that must be attached to your main animgraph make the procedural animations work. As you can see, all we need is pin the linked graph in and it should be good to go! 
 
-This is the most important node that must be attached to make the procedural animations work. As you can see, we are using the properties located in the main animgraph in our linked graph. This is to change those values via the main animgraph values. 
+*_Recoil System:_*
 
-- **_Hand Shake Unset:_**
+![image](https://cdn.discordapp.com/attachments/841359226877116456/1206782218945429514/Recoil.png?ex=65dd4285&is=65cacd85&hm=bd274450e4998cf6369dae26840cac93c9e7a2f96ef17dcde1f972c91e9b4152&)
 
-![image](https://github.com/ImmortalEntertainmentStudios/PCC_Documentation/assets/139135703/7805d88b-704a-43ae-addd-2b4f323ea0f6)
-
-This function maintains the shakes target value at 0 while still giving the shake affect time to finish. It can get placed when the character is idle or when you choose to disable the shake
+The recoil system is a new feature that comes with version 2 of the asset. Using data assets we can set a minimum and maximum random value that get used as multipliers for our curves. The use of curves gives us the smooth recoil feeling that everyone loves! 
 ***
 
 
@@ -107,32 +79,30 @@ This function maintains the shakes target value at 0 while still giving the shak
 
  Let’s look at the main function that drives the procedural animations.
 
-- **_Update Procedural Animation:_**
+*_GET ESSENTIAL VALUES:_*
 
-![image](https://github.com/ImmortalEntertainmentStudios/PCC_Documentation/assets/139135703/cc8aec15-7222-45a4-8963-58fea122050e)
+![image](https://cdn.discordapp.com/attachments/841359226877116456/1206784083867344916/Screenshot_2024-02-12_210848.png?ex=65dd4442&is=65cacf42&hm=d6480a164605f3e6bccada43433df1f756a5dc73a3bfd4f463473c284db98b99&)
 
-This function is in the Character BPI. All Values are set within the component and are called using this function. Looking at the picture below we have broken the “Procedural Parameters” struct. You will notice that we have floats and transforms. All floats and transforms will be set and called using the “Procedural Parameters” struct within the procedural character animation graph.
+This function is in the Character BPI. All Values are set within the component and are called using this function.
+In the picture below you will notice that we have placed our struct in the blueprint thread safe function. This will allow the animgraph nodes to use fast path. Makings calculations a bit faster. 
 
-- **_Spine rotation:_**
-
-![image](https://github.com/ImmortalEntertainmentStudios/PCC_Documentation/assets/139135703/b330aee2-4fb4-4d16-885a-79f7c53520e6)
-
-The spine rotation function is just what it sounds like! it calculates the values of our input to procedurally fix the pitch of the character. In addition, the same rotator uses the input value of our lean allowing our lean function to use the same rotator.
+![image](https://media.discordapp.net/attachments/841359226877116456/1206784566321348668/Screenshot_2024-02-12_211047.png?ex=65dd44b5&is=65cacfb5&hm=c0a421293c5fde0ab6eda946e70b84831aead5175ffdc3244aa2c7e669cd487d&=&format=webp&quality=lossless)
 
 ## THE HUD
 
-- **_Adjuster Hud:_**
+*_Open Close Adjuster Hud:_*
 
-![image](https://github.com/ImmortalEntertainmentStudios/PCC_Documentation/assets/139135703/ac559532-22ed-4a18-a870-215ab469cd2c)
+This function is called within the character and can be called with any key of your choosing. This allows you to simply open and close the HUD. 
+
+![image](https://media.discordapp.net/attachments/841359226877116456/1206793806276730952/Screenshot_2024-02-12_214727.png?ex=65dd4d50&is=65cad850&hm=907d98c97540265beb45b63d14a38df2ee1f936f45c55e8e3984b3045100224c&=&format=webp&quality=lossless)
 
 
-The adjuster hud is the main logic that carries this entire system. It is made easy to use and can be extended easily as well! (information used in interface located in discord support channel) 
+*_Adjuster Hud:_*
 
-- **_Wobble Effect:_**
+![image](https://cdn.discordapp.com/attachments/841359226877116456/1206782219860054036/Screenshot_2024-02-12_074542.png?ex=65dd4286&is=65cacd86&hm=26e2e3fd9c556e28947649f943b95e7abbc211efe7517092829b30b04a7a410e&)
 
-This section works in a very similar fashion. The gait that the dev would like to modify can be selected by the tab. Once the tab is changed the values displayed should change automatically. Here the dev can change the transform of the arms allowing the dev to choose the pose they would like for the held object.
+The adjuster HUD plays the biggest role in this asset. In order to get your desired results for locomotion you can easily set the parameters to your liking until you are satisfied with how the animation looks! Here you can adjust the sway, shake, location and rotation of your current pose. 
+[PLEASE NOTE THAT THE NEW SWAY SYSTEM IS EXPERIMENTAL] 
 
-- **_Hand offset:_**
 
-This section is able to change the amount of the wobble the arms have. You can select the spring to modify such as Roll, Pitch, Yaw, Xloc, YLoc, and Zloc from the tab. All action sections such as walk, run, sprint ect. Can be modified by adjusting the values. 
 
