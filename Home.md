@@ -1,5 +1,4 @@
-![image](https://github.com/ImmortalEntertainmentStudios/PCC_Documentation/assets/139135703/786eabef-2dcf-4796-b7f2-eba4be55fc55)
-
+![image](https://www.unrealengine.com/marketplace/en-US/product/procedural-character-component)
 ## Overview
 The "Procedural Character Component" is a powerful asset designed to streamline character animation by incorporating procedurally generated movements. It offers a range of features and benefits that enhance the animation workflow and deliver lifelike character performances.
 
