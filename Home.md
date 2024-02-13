@@ -1,4 +1,4 @@
-![image](https://github.com/ImmortalEntertainmentStudios/PCC_Documentation/blob/main/image.png?raw=true)
+![image](https://cdn.discordapp.com/attachments/1188882757997318195/1194351194106253434/image.png?ex=65d4f33a&is=65c27e3a&hm=be968db030cae63c982c4a128527f480a9b443f163e96c9962b06d893670bb77&)
 ## Overview
 The "Procedural Character Component" is a powerful asset designed to streamline character animation by incorporating procedurally generated movements. It offers a range of features and benefits that enhance the animation workflow and deliver lifelike character performances.
 
