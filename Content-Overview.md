@@ -8,7 +8,7 @@ Now let's dive into the key features of the PROCEDURAL CHARACTER COMPONENT:
 ## Base Character 
 The base character is where you would need to set all the necessary input functions. These functions are for leaning, aiming, freelooking, switching sights, and pulling the trigger. 
 
-![image]Screenshot 2024-02-12 205729.png
+![image][Screenshot 2024-02-12 205729.png](https://github.com/ImmortalEntertainmentStudios/PCC_Documentation/blob/a6d66fc8cdb92994d83453a13fdac111dc2cd537/Screenshot%202024-02-12%20205729.png)
 
 ## Character BPI
 
